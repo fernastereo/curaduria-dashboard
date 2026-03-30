@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Licencias | Curaduría Urbana 2</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body>
+    <div class="layout">
+
+        <!-- ===== BARRA LATERAL ===== -->
+        <!-- TODO #1: Copiar el bloque <aside class="sidebar">...</aside>
+             que está en index.html y pegarlo aquí.
+             Luego cambiar la clase "active" del enlace "Resumen"
+             al enlace "Licencias" para que se resalte correctamente. -->
+        <aside class="sidebar">
+        </aside>
+
+        <!-- ===== CONTENIDO PRINCIPAL ===== -->
+        <main class="main-content">
+
+            <!-- TODO #2: Crear el encabezado de esta página.
+                 Debe decir "Licencias de Construcción" como título
+                 y "Detalle de todas las licencias otorgadas · 2024" como subtítulo.
+                 Puedes copiar el bloque <header class="page-header"> de index.html
+                 y modificar el texto. -->
+
+
+            <!-- TODO #3: Crear una tarjeta con dos gráficas lado a lado.
+                 Gráfica izquierda: Licencias por estrato (barras horizontales).
+                 Gráfica derecha: Licencias por uso del inmueble (dona).
+                 Pista: mira cómo están creadas las gráficas en:
+                   - js/charts/resumen-charts.js  (para ver la estructura)
+                   - index.html (para ver los canvas y las tarjetas) -->
+
+
+            <!-- TODO #4: Crear la tabla COMPLETA de todas las licencias.
+                 Debe mostrar TODAS las licencias del array (no solo 8).
+                 Columnas: Radicado, Fecha, Solicitante, Modalidad,
+                            Uso, Estrato, Área (m²), Barrio, Ingreso, Estado.
+                 Pista: mira js/components/tabla-recientes.js como referencia,
+                        pero aquí debes recorrer el array completo sin .slice(). -->
+
+        </main>
+    </div>
+
+    <script src="../js/data/licencias.js"></script>
+    <!-- TODO #5: Crear el archivo js/charts/licencias-charts.js
+         con las funciones para las dos gráficas de esta página
+         y enlazarlo aquí con una etiqueta <script>. -->
+</body>
+</html>

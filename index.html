@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curaduría Urbana 2 · Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body>
+    <div class="layout">
+
+        <!-- ===== BARRA LATERAL ===== -->
+        <aside class="sidebar">
+            <div class="sidebar-brand">
+                <div class="brand-badge">CU2</div>
+                <div>
+                    <p class="brand-name">Curaduría Urbana 2</p>
+                    <p class="brand-city">Barranquilla, Atlántico</p>
+                </div>
+            </div>
+
+            <p class="nav-label">MENÚ</p>
+            <nav class="sidebar-nav">
+                <a href="index.html" class="nav-item active">
+                    <span class="nav-icon">▦</span> Resumen
+                </a>
+                <a href="pages/licencias.html" class="nav-item">
+                    <span class="nav-icon">☰</span> Licencias
+                </a>
+                <a href="pages/areas.html" class="nav-item">
+                    <span class="nav-icon">⊞</span> Áreas
+                </a>
+                <a href="pages/ingresos.html" class="nav-item">
+                    <span class="nav-icon">◈</span> Ingresos
+                </a>
+                <a href="pages/proyectos.html" class="nav-item">
+                    <span class="nav-icon">⬡</span> Proyectos
+                </a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <p>Dashboard v1.0</p>
+                <p>Vigencia 2024</p>
+            </div>
+        </aside>
+
+        <!-- ===== CONTENIDO PRINCIPAL ===== -->
+        <main class="main-content">
+
+            <header class="page-header">
+                <div>
+                    <h1 class="page-title">Resumen General</h1>
+                    <p class="page-subtitle">Estadísticas consolidadas de licencias de construcción · 2024</p>
+                </div>
+                <span class="status-badge">Actualizado: Dic 2024</span>
+            </header>
+
+            <!-- KPI Cards — renderizadas por JavaScript (ver js/components/kpi-cards.js) -->
+            <div class="kpi-grid" id="kpi-grid">
+            </div>
+
+            <!-- Gráficas -->
+            <div class="charts-row">
+                <div class="card">
+                    <div class="card-header">
+                        <h2 class="card-title">Licencias otorgadas por mes</h2>
+                        <span class="card-badge">2024</span>
+                    </div>
+                    <div class="chart-container">
+                        <canvas id="chartLicenciasMes"></canvas>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <h2 class="card-title">Distribución por modalidad</h2>
+                        <span class="card-badge">Total</span>
+                    </div>
+                    <div class="chart-container">
+                        <canvas id="chartModalidades"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tabla de licencias recientes -->
+            <div class="card">
+                <div class="card-header">
+                    <h2 class="card-title">Últimas licencias otorgadas</h2>
+                    <a href="pages/licencias.html" class="card-link">Ver todas →</a>
+                </div>
+                <div id="tabla-recientes">
+                    <!-- Renderizado por js/components/tabla-recientes.js -->
+                </div>
+            </div>
+
+        </main>
+    </div>
+
+    <!-- Datos -->
+    <script src="js/data/licencias.js"></script>
+
+    <!-- Componentes -->
+    <script src="js/components/kpi-cards.js"></script>
+    <script src="js/components/tabla-recientes.js"></script>
+    <script src="js/charts/resumen-charts.js"></script>
+
+    <!-- Punto de entrada -->
+    <script src="js/main.js"></script>
+</body>
+</html>
